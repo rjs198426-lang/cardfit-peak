@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T00:00:00.000Z",
+  "updatedAt": "2026-12-04T22:41:13.680Z",
   "source": "https://www.card-gorilla.com/sitemap-cards.xml",
   "products": [
     {
@@ -105,6 +105,14 @@
       "cardType": "credit",
       "availability": "listed",
       "sourceUrl": "https://www.card-gorilla.com/card/detail/3099"
+    },
+    {
+      "id": "cg-3096",
+      "name": "구독킹 하나카드",
+      "issuer": "하나카드",
+      "cardType": "credit",
+      "availability": "listed",
+      "sourceUrl": "https://www.card-gorilla.com/card/detail/3096"
     }
   ]
 }
