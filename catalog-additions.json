@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:41:13.680Z",
+  "updatedAt": "2026-12-10T05:53:16.286Z",
   "source": "https://www.card-gorilla.com/sitemap-cards.xml",
   "products": [
     {
@@ -113,6 +113,14 @@
       "cardType": "credit",
       "availability": "listed",
       "sourceUrl": "https://www.card-gorilla.com/card/detail/3096"
+    },
+    {
+      "id": "cg-3103",
+      "name": "카카오뱅크 트래블 체크카드",
+      "issuer": "카카오뱅크",
+      "cardType": "check",
+      "availability": "listed",
+      "sourceUrl": "https://www.card-gorilla.com/card/detail/3103"
     }
   ]
 }
