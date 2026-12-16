@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:09:09.363Z",
+  "updatedAt": "2026-12-16T22:43:53.155Z",
   "source": "https://www.card-gorilla.com/sitemap-cards.xml",
   "products": [
     {
@@ -121,6 +121,14 @@
       "cardType": "check",
       "availability": "listed",
       "sourceUrl": "https://www.card-gorilla.com/card/detail/3103"
+    },
+    {
+      "id": "cg-3105",
+      "name": "T PREMIUM 삼성카드",
+      "issuer": "삼성카드",
+      "cardType": "credit",
+      "availability": "listed",
+      "sourceUrl": "https://www.card-gorilla.com/card/detail/3105"
     }
   ]
 }
