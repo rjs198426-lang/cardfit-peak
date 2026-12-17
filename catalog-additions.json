@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:43:53.155Z",
+  "updatedAt": "2026-12-17T19:53:49.499Z",
   "source": "https://www.card-gorilla.com/sitemap-cards.xml",
   "products": [
     {
@@ -129,6 +129,22 @@
       "cardType": "credit",
       "availability": "listed",
       "sourceUrl": "https://www.card-gorilla.com/card/detail/3105"
+    },
+    {
+      "id": "cg-3104",
+      "name": "파인애플 신한카드",
+      "issuer": "신한카드",
+      "cardType": "credit",
+      "availability": "listed",
+      "sourceUrl": "https://www.card-gorilla.com/card/detail/3104"
+    },
+    {
+      "id": "cg-3106",
+      "name": "kt M mobileⅡ카드",
+      "issuer": "KB국민카드",
+      "cardType": "credit",
+      "availability": "listed",
+      "sourceUrl": "https://www.card-gorilla.com/card/detail/3106"
     }
   ]
 }
